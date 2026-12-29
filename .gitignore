@@ -1,0 +1,21 @@
+# Local only
+local/
+.cursor/
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Model weights and downloads
+models/
+
+# CMake / build
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+.cache/
+_deps/
